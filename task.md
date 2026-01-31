@@ -1,2 +1,2 @@
-team(F9-I7)(MHSRR-PSRN)
-DEVOPS
+## Daily Tasks
+- Complete Git assignmentgit add TASKS.md
